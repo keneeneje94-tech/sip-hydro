@@ -1,0 +1,16 @@
+android/
+ios/
+linux/
+macos/
+windows/
+test/
+.dart_tool/
+.idea/
+.flutter-plugins
+.flutter-plugins-dependencies
+.metadata
+pubspec.lock
+analysis_options.yaml
+firestore.rules
+test_output.txt
+test_results.txt
